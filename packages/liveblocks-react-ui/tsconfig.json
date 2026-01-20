@@ -1,0 +1,15 @@
+{
+  // Use the same settings for all packages
+  "extends": "../../shared/tsconfig.common.json",
+  "compilerOptions": {
+    "lib": ["dom", "es2022"]
+  },
+  "include": [
+    "_private",
+    "primitives",
+    "plugins",
+    "src",
+    "styles",
+    "rollup.config.js"
+  ]
+}
